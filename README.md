@@ -30,7 +30,9 @@ export default defineNuxtConfig({
     'vxe-table-nuxt',
     'vxe-table-nuxt'
   ],
-  vxeTableSetting: { /** Options */ }
+  vxeTableSetting: {
+    // global: false // 是否按需加载
+  }
 })
 ```
 
