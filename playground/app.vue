@@ -2,20 +2,12 @@
 </script>
 
 <template>
-  <vxe-layout-container vertical>
-    <vxe-layout-header class="bg1">
-      <div style="height: 50px">头部</div>
-    </vxe-layout-header>
-
-    <vxe-layout-body class="bg3">
-      <div style="height: 400px">内容</div>
-      <div style="height: 400px">内容</div>
-    </vxe-layout-body>
-
-    <vxe-layout-footer class="bg4">
-      <div style="height: 30px">底部</div>
-    </vxe-layout-footer>
-  </vxe-layout-container>
+  <div>
+    <vxe-table>
+      <vxe-column title="aa" />
+    </vxe-table>
+    <VxeGrid />
+  </div>
 </template>
 
 <style lang="scss" scoped>
